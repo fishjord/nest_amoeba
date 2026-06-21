@@ -1,0 +1,36 @@
+{
+    "layout": {
+        "hspace": "1mm",
+        "vspace": "1mm",
+        "rows": "5",
+        "cols": "6"
+    },
+    "tabs": {
+        "type": "fixed"
+    },
+    "cuts": {
+        "type": "mousebites"
+    },
+    "framing": {
+        "type": "railstb"
+    },
+    "text": {
+        "type": "simple",
+        "voffset": "2.5mm",
+        "text": "Nest Amoeba v0 by Ness"
+    },
+    "text2": {
+        "type": "simple",
+        "voffset": "-2.5mm",
+        "text": "Inspired by Amoeba single key pcbs from https://github.com/mtl/keyboard-pcbs",
+        "anchor": "mb"
+    },
+    "text3": {
+        "type": "simple",
+        "hoffset": "1.5mm",
+        "voffset": "2.5mm",
+        "hjustify": "left",
+        "text": "JLCJLCJLCJLC",
+        "anchor": "tl"
+    }
+}
