@@ -867,7 +867,7 @@
     "netclass_patterns": [
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-Net-(SW1-D)"
+        "pattern": "Board_0-row"
       },
       {
         "netclass": "Board_0-Default",
@@ -875,7 +875,11 @@
       },
       {
         "netclass": "Board_0-Default",
-        "pattern": "Board_0-row"
+        "pattern": "Board_0-Net-(SW1-D)"
+      },
+      {
+        "netclass": "Board_1-Default",
+        "pattern": "Board_1-Net-(SW1-D)"
       },
       {
         "netclass": "Board_1-Default",
@@ -886,20 +890,20 @@
         "pattern": "Board_1-row"
       },
       {
-        "netclass": "Board_1-Default",
-        "pattern": "Board_1-Net-(SW1-D)"
-      },
-      {
-        "netclass": "Board_2-Default",
-        "pattern": "Board_2-col"
-      },
-      {
         "netclass": "Board_2-Default",
         "pattern": "Board_2-row"
       },
       {
         "netclass": "Board_2-Default",
         "pattern": "Board_2-Net-(SW1-D)"
+      },
+      {
+        "netclass": "Board_2-Default",
+        "pattern": "Board_2-col"
+      },
+      {
+        "netclass": "Board_3-Default",
+        "pattern": "Board_3-col"
       },
       {
         "netclass": "Board_3-Default",
@@ -910,12 +914,8 @@
         "pattern": "Board_3-row"
       },
       {
-        "netclass": "Board_3-Default",
-        "pattern": "Board_3-col"
-      },
-      {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-col"
+        "pattern": "Board_4-row"
       },
       {
         "netclass": "Board_4-Default",
@@ -923,7 +923,7 @@
       },
       {
         "netclass": "Board_4-Default",
-        "pattern": "Board_4-row"
+        "pattern": "Board_4-col"
       },
       {
         "netclass": "Board_5-Default",
@@ -951,6 +951,10 @@
       },
       {
         "netclass": "Board_7-Default",
+        "pattern": "Board_7-Net-(SW1-D)"
+      },
+      {
+        "netclass": "Board_7-Default",
         "pattern": "Board_7-col"
       },
       {
@@ -958,8 +962,8 @@
         "pattern": "Board_7-row"
       },
       {
-        "netclass": "Board_7-Default",
-        "pattern": "Board_7-Net-(SW1-D)"
+        "netclass": "Board_8-Default",
+        "pattern": "Board_8-Net-(SW1-D)"
       },
       {
         "netclass": "Board_8-Default",
@@ -967,15 +971,11 @@
       },
       {
         "netclass": "Board_8-Default",
-        "pattern": "Board_8-Net-(SW1-D)"
-      },
-      {
-        "netclass": "Board_8-Default",
         "pattern": "Board_8-col"
       },
       {
         "netclass": "Board_9-Default",
-        "pattern": "Board_9-row"
+        "pattern": "Board_9-Net-(SW1-D)"
       },
       {
         "netclass": "Board_9-Default",
@@ -983,7 +983,7 @@
       },
       {
         "netclass": "Board_9-Default",
-        "pattern": "Board_9-Net-(SW1-D)"
+        "pattern": "Board_9-row"
       },
       {
         "netclass": "Board_10-Default",
@@ -1011,7 +1011,7 @@
       },
       {
         "netclass": "Board_12-Default",
-        "pattern": "Board_12-col"
+        "pattern": "Board_12-row"
       },
       {
         "netclass": "Board_12-Default",
@@ -1019,7 +1019,11 @@
       },
       {
         "netclass": "Board_12-Default",
-        "pattern": "Board_12-row"
+        "pattern": "Board_12-col"
+      },
+      {
+        "netclass": "Board_13-Default",
+        "pattern": "Board_13-col"
       },
       {
         "netclass": "Board_13-Default",
@@ -1028,10 +1032,6 @@
       {
         "netclass": "Board_13-Default",
         "pattern": "Board_13-row"
-      },
-      {
-        "netclass": "Board_13-Default",
-        "pattern": "Board_13-col"
       },
       {
         "netclass": "Board_14-Default",
@@ -1059,7 +1059,7 @@
       },
       {
         "netclass": "Board_16-Default",
-        "pattern": "Board_16-row"
+        "pattern": "Board_16-col"
       },
       {
         "netclass": "Board_16-Default",
@@ -1067,7 +1067,11 @@
       },
       {
         "netclass": "Board_16-Default",
-        "pattern": "Board_16-col"
+        "pattern": "Board_16-row"
+      },
+      {
+        "netclass": "Board_17-Default",
+        "pattern": "Board_17-col"
       },
       {
         "netclass": "Board_17-Default",
@@ -1078,8 +1082,8 @@
         "pattern": "Board_17-Net-(SW1-D)"
       },
       {
-        "netclass": "Board_17-Default",
-        "pattern": "Board_17-col"
+        "netclass": "Board_18-Default",
+        "pattern": "Board_18-row"
       },
       {
         "netclass": "Board_18-Default",
@@ -1090,20 +1094,20 @@
         "pattern": "Board_18-Net-(SW1-D)"
       },
       {
-        "netclass": "Board_18-Default",
-        "pattern": "Board_18-row"
-      },
-      {
-        "netclass": "Board_19-Default",
-        "pattern": "Board_19-col"
-      },
-      {
         "netclass": "Board_19-Default",
         "pattern": "Board_19-Net-(SW1-D)"
       },
       {
         "netclass": "Board_19-Default",
         "pattern": "Board_19-row"
+      },
+      {
+        "netclass": "Board_19-Default",
+        "pattern": "Board_19-col"
+      },
+      {
+        "netclass": "Board_20-Default",
+        "pattern": "Board_20-Net-(SW1-D)"
       },
       {
         "netclass": "Board_20-Default",
@@ -1114,16 +1118,12 @@
         "pattern": "Board_20-row"
       },
       {
-        "netclass": "Board_20-Default",
-        "pattern": "Board_20-Net-(SW1-D)"
+        "netclass": "Board_21-Default",
+        "pattern": "Board_21-Net-(SW1-D)"
       },
       {
         "netclass": "Board_21-Default",
         "pattern": "Board_21-row"
-      },
-      {
-        "netclass": "Board_21-Default",
-        "pattern": "Board_21-Net-(SW1-D)"
       },
       {
         "netclass": "Board_21-Default",
@@ -1135,19 +1135,19 @@
       },
       {
         "netclass": "Board_22-Default",
-        "pattern": "Board_22-col"
-      },
-      {
-        "netclass": "Board_22-Default",
         "pattern": "Board_22-Net-(SW1-D)"
       },
       {
-        "netclass": "Board_23-Default",
-        "pattern": "Board_23-Net-(SW1-D)"
+        "netclass": "Board_22-Default",
+        "pattern": "Board_22-col"
       },
       {
         "netclass": "Board_23-Default",
         "pattern": "Board_23-col"
+      },
+      {
+        "netclass": "Board_23-Default",
+        "pattern": "Board_23-Net-(SW1-D)"
       },
       {
         "netclass": "Board_23-Default",
@@ -1167,7 +1167,7 @@
       },
       {
         "netclass": "Board_25-Default",
-        "pattern": "Board_25-row"
+        "pattern": "Board_25-col"
       },
       {
         "netclass": "Board_25-Default",
@@ -1175,7 +1175,7 @@
       },
       {
         "netclass": "Board_25-Default",
-        "pattern": "Board_25-col"
+        "pattern": "Board_25-row"
       },
       {
         "netclass": "Board_26-Default",
@@ -1191,15 +1191,15 @@
       },
       {
         "netclass": "Board_27-Default",
+        "pattern": "Board_27-Net-(SW1-D)"
+      },
+      {
+        "netclass": "Board_27-Default",
         "pattern": "Board_27-col"
       },
       {
         "netclass": "Board_27-Default",
         "pattern": "Board_27-row"
-      },
-      {
-        "netclass": "Board_27-Default",
-        "pattern": "Board_27-Net-(SW1-D)"
       },
       {
         "netclass": "Board_28-Default",
