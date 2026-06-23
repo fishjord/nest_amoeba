@@ -487,7 +487,8 @@
   "libraries": {
     "pinned_footprint_libs": [
       "Keebio-Parts",
-      "nest_amoeba"
+      "nest_amoeba",
+      "keyswitches"
     ],
     "pinned_symbol_libs": [
       "nest_amoeba"
